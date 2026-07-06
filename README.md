@@ -1,4 +1,4 @@
-# SentriAI – Intelligent Content Moderation System
+# Content Moderation System
 
 ## Overview
 
@@ -117,8 +117,8 @@ User Upload
 # SentriAI
 ## Repositories
 
-- Frontend: https://github.com/Jagadeesh-2006r/intelligent_content_moderation_system_frontend
+- Frontend: https://github.com/indra1220/content_moderation_frontend
 
-- Backend: https://github.com/Jagadeesh-2006r/intelligent_content_moderation_system_backend
+- Backend: https://github.com/indra1220/content_moderation_backend
 
-- ML Engine: https://github.com/Jagadeesh-2006r/intelligent_content_moderation_system_ml_engine
+- ML Engine: https://github.com/indra1220/content_moderation_ml_engine
