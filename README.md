@@ -14,7 +14,7 @@ Every day, millions of users upload posts, comments, images, and videos across s
 
 ## Solution
 
-SentriAI automates the content moderation process by combining Artificial Intelligence with UiPath enterprise automation. The system performs real-time analysis of text, images, and videos, classifies content based on AI confidence, and automatically takes appropriate moderation actions while ensuring human oversight for uncertain cases.
+Content moderation automates the content moderation process by combining Artificial Intelligence with UiPath enterprise automation. The system performs real-time analysis of text, images, and videos, classifies content based on AI confidence, and automatically takes appropriate moderation actions while ensuring human oversight for uncertain cases.
 
 ---
 
@@ -105,16 +105,16 @@ User Upload
 
 ## Hackathon
 
-**Project Name:** SentriAI – Intelligent Content Moderation System
+**Project Name:** Content Moderation System
 
-**Hackathon:** UiPath AgentHack
+
 
 **Track:** Track 1 – UiPath Maestro Case
 
 
-# SentriAI-Intelligent-Content-Moderation-All-Repositories
+# Content-Moderation-All-Repositories
 
-# SentriAI
+
 ## Repositories
 
 - Frontend: https://github.com/indra1220/content_moderation_frontend
